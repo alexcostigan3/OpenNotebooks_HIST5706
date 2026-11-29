@@ -84,3 +84,5 @@ Distant Viewer:
 
 - Therefore, using Distant Viewer was a good practice in learning how artificial intelligence understands these sites and objects, but it does not further our interpretation of these social media pages as Master's students. 
 - Next, we will have to try PixPlot or change direction to a textual analysis of the original metadata (or both).
+
+- * I realized after that because I am not downloading my Obsidian file as a pdf but uploading it as a markdown file the images cannot be seen, but they will be in Gwen and I's presentation!
